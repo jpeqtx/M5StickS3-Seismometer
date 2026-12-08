@@ -1,5 +1,7 @@
 ﻿# M5StickS3 Seismometer
 
+日本語 | [English](README.en.md)
+
 M5StickS3 + ENV III Hat による高精度震度計。
 気象庁の計測震度算出法に準拠したリアルタイム震度演算を実装しています。
 

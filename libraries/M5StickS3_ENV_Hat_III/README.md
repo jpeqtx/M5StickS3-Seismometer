@@ -1,6 +1,8 @@
 <!-- ファイル名: README.md -->
 # M5StickS3 ENV Hat III
 
+日本語 | [English](README.en.md)
+
 M5StickS3 + ENV III HAT（SHT30 + QMP6988）用のArduinoライブラリ。
 CPU由来の熱影響を**自動補正**し、正確な気温・湿度・気圧を取得します。
 
